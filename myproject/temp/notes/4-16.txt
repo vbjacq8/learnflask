@@ -1,0 +1,4 @@
+-Messed with http_methods
+-Encapsulation with POST method post_login()
+-rendered .html template in templates folder
+-

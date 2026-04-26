@@ -1,0 +1,5 @@
+Learned how the decorators manage the requests and routes to go with. 
+-Constructed urls from function names and parameters
+-Used variable rules as input to functions, reflected in url
+-Explored canonical endings for paths
+-Investigated different decorators that handle GET and POST requests

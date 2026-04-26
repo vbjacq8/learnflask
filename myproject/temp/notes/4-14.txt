@@ -1,0 +1,3 @@
+Got started with flask, installed virtual environment. Had to restart VS code to get it 
+running on the local server. Exploring why we import markupsafe and request modules.
+

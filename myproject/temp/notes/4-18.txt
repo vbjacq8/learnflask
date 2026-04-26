@@ -1,0 +1,8 @@
+Fixed request_ex.py
+Root route directs to login info. The form that is filled goes into the function, 
+and depending on the response we execute a different function that routes to a different url. 
+
+Looked at an upload example
+Upload requires a form, verifies the file type and puts it in the uploads folder.
+>Calls download_file method with variable
+Then I tried to route the request to an http with img.

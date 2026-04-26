@@ -1,0 +1,3 @@
+Messing with request.form
+Connected a database to the request.form html keys
+Messed with more html. all of them are html, with embedded css.

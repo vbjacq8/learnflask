@@ -1,0 +1,5 @@
+Looked at upload template a little bit. Didn't really do anything, just testing.
+
+Copied sample functions that read cookies and also create them. To create cookies, we can 
+responsify a string that is the result of a view function or something and then 
+access response.get_cookies blablabla.

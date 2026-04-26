@@ -1,0 +1,6 @@
+Did an example with
+message flashing
+using flash() 
+and get_flashed_messages() in the jinja template.
+
+Made login2.html, index.html, and flash_ex.py.
